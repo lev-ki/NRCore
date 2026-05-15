@@ -1,0 +1,15 @@
+{
+  "name": "com.nerdingroom.core",
+  "version": "1.0.1",
+  "displayName": "Nerding Room Core Tech",
+  "description": "",
+  "unity": "6000.3",
+  "author": {
+    "name": "Lev K."
+  },
+  "dependencies": {
+    "com.unity.inputsystem": "1.18.0",
+    "com.unity.graphtoolkit": "0.4.0-exp.2",
+    "com.unity.localization": "1.5.9"
+  }
+}
