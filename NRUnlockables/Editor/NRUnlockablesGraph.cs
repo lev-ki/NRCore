@@ -21,13 +21,13 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
 
         public override void OnEnable()
         {
-            NRUnlockablesEditorSubsystem.CurrentlyEditedGraphName = name;
+            NRUnlockablesEditorSubsystem.CurrentlyEditedGraphName = Name;
             IEnumerable<INode> nodes = GetNodes();
             foreach (INode node in nodes)
             {
                 if (node is NRUnlockableNode nodeUnlockable)
                 {
-                    nodeUnlockable.graphPrefix = name;
+                    nodeUnlockable.graphPrefix = Name;
                 }
             }
         }
@@ -45,7 +45,7 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
                 NRUnlockableRootNode rootNode = node as NRUnlockableRootNode;
                 if (rootNode != null)
                 {
-                    string handleName = name + "_" + rootNode.cachedHandleName;
+                    string handleName = Name + "_" + rootNode.cachedHandleName;
                     NRHandleEditorSubsystem.RequestHandle(handleName, "Unlockables");
                     continue;
                 }
@@ -54,7 +54,7 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
                 
                 if (nodeUnlockable != null)
                 {
-                    string handleName = name + "_" + nodeUnlockable.cachedHandleName;
+                    string handleName = Name + "_" + nodeUnlockable.cachedHandleName;
                     NRHandleEditorSubsystem.RequestHandle(handleName, "Unlockables");
                     NRUnlockablesEditorSubsystem.RequestDefinition(new NRHandle(handleName), nodeUnlockable);
                 }

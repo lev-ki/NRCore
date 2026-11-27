@@ -31,7 +31,7 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
             {
                 ctx.AddObjectToAsset(OutputDefinitionAssetIdName, outputDefinition);
                 ctx.SetMainObject(outputDefinition);
-                NRUnlockablesEditorSubsystem.RequestCleanup(outputDefinition, graph.name);
+                NRUnlockablesEditorSubsystem.RequestCleanup(outputDefinition, graph.Name);
             }
         }
 
@@ -46,7 +46,7 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
                 return;
             }
 
-            outputDefinition.RootNodeHandle = new NRHandleRef(NRHandleSO.TryGetHandle(graph.name + "_" + rootNode.cachedHandleName, "Unlockables"));
+            outputDefinition.RootNodeHandle = new NRHandleRef(NRHandleSO.TryGetHandle(graph.Name + "_" + rootNode.cachedHandleName, "Unlockables"));
             if (!outputDefinition.RootNodeHandle.IsValid())
             {
                 return;
@@ -72,7 +72,7 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
                     continue;
                 }
 
-                NRHandleSO handle = NRHandleSO.TryGetHandle(graph.name + "_" + node.cachedHandleName, "Unlockables");
+                NRHandleSO handle = NRHandleSO.TryGetHandle(graph.Name + "_" + node.cachedHandleName, "Unlockables");
 
                 if (!handle)
                 {
