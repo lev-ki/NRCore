@@ -1,4 +1,5 @@
-﻿using System;
+#if UNITY_EDITOR
+using System;
 using NerdingRoom.Scripts.Core.NRGameResources.Editor;
 using NerdingRoom.Scripts.Core.NRHandles;
 using NerdingRoom.Scripts.Core.NRHandles.Editor;
@@ -122,3 +123,4 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
         }
     }
 }
+#endif

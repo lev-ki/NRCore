@@ -1,3 +1,4 @@
+#if UNITY_EDITOR
 using System;
 using System.Collections.Generic;
 using NerdingRoom.Scripts.Core.NRHandles;
@@ -62,3 +63,4 @@ namespace NerdingRoom.Scripts.Core.Unlockables.Editor
         }
     }
 }
+#endif

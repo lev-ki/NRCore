@@ -49,7 +49,9 @@ namespace NerdingRoom.Scripts.Core.NRHandles
                 return handle;
             }
 #endif
-            return Resources.Load<NRHandleSO>(path);
+            string folder = settings.HandlesResourcePath;
+            if (!string.IsNullOrEmpty(subfolder)) folder += "/" + subfolder;
+            return Resources.Load<NRHandleSO>(folder + "/" + name);
         }
 
         public static NRHandleSO GetOrCreate(string name, string subfolder = "")

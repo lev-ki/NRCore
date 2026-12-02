@@ -43,7 +43,7 @@ namespace NerdingRoom.Scripts.Core.NRHandles
             {
                 return;
             }
-            var assets = Resources.LoadAll<NRHandleSO>(baseHandlesPath);
+            var assets = Resources.LoadAll<NRHandleSO>(settings.HandlesResourcePath);
 #endif
             
             _all = new();

@@ -6,6 +6,16 @@ using UnityEngine;
 public class NRCoreSettings : ScriptableObject
 {
     public string HandlesRoot = "Assets/Resources/Handles";
+    public string HandlesResourcePath
+    {
+        get
+        {
+            const string marker = "/Resources/";
+            string folder = (HandlesRoot ?? "").Replace('\\', '/').TrimEnd('/');
+            int start = folder.LastIndexOf(marker, StringComparison.Ordinal);
+            return start < 0 ? folder : folder.Substring(start + marker.Length);
+        }
+    }
     public string UnlockablesRoot = "Assets/Resources/Unlockables";
 }
 
